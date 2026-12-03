@@ -10,6 +10,10 @@ body{
 }
 
 h1{
-    font-size: 75px;
+    font-size: 175px;
     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+p{
+    text-align: start;
+    font-size: 100px;
 }
