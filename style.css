@@ -1,6 +1,15 @@
 img{
+    border-radius: 20px;
     width: 450px;
 }
 body{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color:rgb(133, 0, 0);
+    color: ;
     text-align: center;
+}
+
+h1{
+    font-size: 75px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
 }
